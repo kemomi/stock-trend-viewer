@@ -1,9 +1,9 @@
 {
   "symbol": "ANT",
-  "fetchedAt": "2026-12-01T20:00:21.786Z",
+  "fetchedAt": "2026-12-02T16:17:05.848Z",
   "range": "3mo",
   "interval": "1d",
-  "currentPrice": 112.33,
+  "currentPrice": 109.7,
   "previousClose": 111.5,
   "currency": "USD",
   "exchange": "NMS",
@@ -15,21 +15,21 @@
       "fullExchangeName": "NasdaqGS",
       "instrumentType": "EQUITY",
       "firstTradeDate": 1795098600,
-      "regularMarketTime": 1796155220,
+      "regularMarketTime": 1796228225,
       "hasPrePostMarketData": true,
       "gmtoffset": -18000,
       "timezone": "EST",
       "exchangeTimezoneName": "America/New_York",
-      "regularMarketPrice": 112.33,
-      "regularMarketChangePercent": 5.524,
-      "fulldayPrice": 112.33,
-      "fulldayChange": 8.618,
-      "fulldayChangePercent": 10.41,
+      "regularMarketPrice": 109.7,
+      "regularMarketChangePercent": -0.957,
+      "fulldayPrice": 109.7,
+      "fulldayChange": -1.06,
+      "fulldayChangePercent": -0.957,
       "fiftyTwoWeekHigh": 115.1,
       "fiftyTwoWeekLow": 73.85,
-      "regularMarketDayHigh": 113.163,
-      "regularMarketDayLow": 101.4,
-      "regularMarketVolume": 151575576,
+      "regularMarketDayHigh": 114.77,
+      "regularMarketDayLow": 106.44,
+      "regularMarketVolume": 60746058,
       "longName": "Anthropic, PBC",
       "shortName": "Anthropic, PBC",
       "chartPreviousClose": 111.5,
@@ -37,20 +37,20 @@
       "currentTradingPeriod": {
         "pre": {
           "timezone": "EST",
-          "end": 1796135400,
-          "start": 1796115600,
+          "start": 1796202000,
+          "end": 1796221800,
           "gmtoffset": -18000
         },
         "regular": {
           "timezone": "EST",
-          "end": 1796158800,
-          "start": 1796135400,
+          "start": 1796221800,
+          "end": 1796245200,
           "gmtoffset": -18000
         },
         "post": {
           "timezone": "EST",
-          "end": 1796173200,
-          "start": 1796158800,
+          "start": 1796245200,
+          "end": 1796259600,
           "gmtoffset": -18000
         }
       },
@@ -72,7 +72,8 @@
       1795617000,
       1795789800,
       1796049000,
-      1796135400
+      1796135400,
+      1796221800
     ],
     "indicators": {
       "quote": [
@@ -85,27 +86,8 @@
             85.91999816894531,
             93.38999938964844,
             109,
-            113.16300201416016
-          ],
-          "volume": [
-            857312300,
-            400460300,
-            254101700,
-            313046200,
-            293740400,
-            143747700,
-            378657600,
-            151575576
-          ],
-          "low": [
-            92.72000122070312,
-            83.05000305175781,
-            84.61000061035156,
-            75.61000061035156,
-            73.8499984741211,
-            84.51000213623047,
-            95.66000366210938,
-            101.4000015258789
+            113.16000366210938,
+            114.7699966430664
           ],
           "close": [
             97.16999816894531,
@@ -115,7 +97,8 @@
             82.79000091552734,
             91.87999725341797,
             106.44999694824219,
-            112.33000183105469
+            110.76000213623047,
+            109.69999694824219
           ],
           "open": [
             111.5,
@@ -125,7 +108,30 @@
             77.93000030517578,
             84.98999786376953,
             96.62000274658203,
-            104.87999725341797
+            104.88999938964844,
+            106.9000015258789
+          ],
+          "low": [
+            92.72000122070312,
+            83.05000305175781,
+            84.61000061035156,
+            75.61000061035156,
+            73.8499984741211,
+            84.51000213623047,
+            95.66000366210938,
+            101.4000015258789,
+            106.44000244140625
+          ],
+          "volume": [
+            857312300,
+            400460300,
+            254101700,
+            313046200,
+            293740400,
+            143747700,
+            378657600,
+            180080200,
+            60746058
           ]
         }
       ],
@@ -139,7 +145,8 @@
             82.79000091552734,
             91.87999725341797,
             106.44999694824219,
-            112.33000183105469
+            110.76000213623047,
+            109.69999694824219
           ]
         }
       ]
