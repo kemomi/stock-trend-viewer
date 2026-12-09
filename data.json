@@ -1,9 +1,9 @@
 {
   "symbol": "ANT",
-  "fetchedAt": "2026-12-08T14:58:00.403Z",
+  "fetchedAt": "2026-12-09T01:07:24.506Z",
   "range": "3mo",
   "interval": "1d",
-  "currentPrice": 111.355,
+  "currentPrice": 116.8,
   "previousClose": 111.5,
   "currency": "USD",
   "exchange": "NMS",
@@ -15,21 +15,21 @@
       "fullExchangeName": "NasdaqGS",
       "instrumentType": "EQUITY",
       "firstTradeDate": 1795098600,
-      "regularMarketTime": 1796741880,
+      "regularMarketTime": 1796763601,
       "hasPrePostMarketData": true,
       "gmtoffset": -18000,
       "timezone": "EST",
       "exchangeTimezoneName": "America/New_York",
-      "regularMarketPrice": 111.355,
-      "regularMarketChangePercent": -3.739,
-      "fulldayPrice": 111.355,
-      "fulldayChange": -4.325,
-      "fulldayChangePercent": -3.739,
+      "regularMarketPrice": 116.8,
+      "regularMarketChangePercent": 0.968,
+      "fulldayPrice": 115.6,
+      "fulldayChange": -0.08,
+      "fulldayChangePercent": -0.069,
       "fiftyTwoWeekHigh": 128.27,
       "fiftyTwoWeekLow": 73.85,
-      "regularMarketDayHigh": 115.27,
+      "regularMarketDayHigh": 120.24,
       "regularMarketDayLow": 110.48,
-      "regularMarketVolume": 19998263,
+      "regularMarketVolume": 98278166,
       "longName": "Anthropic, PBC",
       "shortName": "Anthropic, PBC",
       "chartPreviousClose": 111.5,
@@ -37,20 +37,20 @@
       "currentTradingPeriod": {
         "pre": {
           "timezone": "EST",
-          "start": 1796720400,
           "end": 1796740200,
+          "start": 1796720400,
           "gmtoffset": -18000
         },
         "regular": {
           "timezone": "EST",
-          "start": 1796740200,
           "end": 1796763600,
+          "start": 1796740200,
           "gmtoffset": -18000
         },
         "post": {
           "timezone": "EST",
-          "start": 1796763600,
           "end": 1796778000,
+          "start": 1796763600,
           "gmtoffset": -18000
         }
       },
@@ -82,6 +82,21 @@
     "indicators": {
       "quote": [
         {
+          "close": [
+            97.16999816894531,
+            88.91000366210938,
+            87.63999938964844,
+            81.91000366210938,
+            82.79000091552734,
+            91.87999725341797,
+            106.44999694824219,
+            110.76000213623047,
+            111.77999877929688,
+            121.04000091552734,
+            126,
+            115.68000030517578,
+            null
+          ],
           "high": [
             115.0999984741211,
             92.55999755859375,
@@ -95,22 +110,7 @@
             123.19999694824219,
             128.27000427246094,
             120.1500015258789,
-            115.2699966430664
-          ],
-          "volume": [
-            857312300,
-            400460300,
-            254101700,
-            313046200,
-            293740400,
-            143747700,
-            378657600,
-            180832900,
-            131169000,
-            178704600,
-            189537300,
-            110168100,
-            19998263
+            120.23999786376953
           ],
           "low": [
             92.72000122070312,
@@ -142,20 +142,20 @@
             118.80000305175781,
             114.59500122070312
           ],
-          "close": [
-            97.16999816894531,
-            88.91000366210938,
-            87.63999938964844,
-            81.91000366210938,
-            82.79000091552734,
-            91.87999725341797,
-            106.44999694824219,
-            110.76000213623047,
-            111.77999877929688,
-            121.04000091552734,
-            126,
-            115.68000030517578,
-            111.3550033569336
+          "volume": [
+            857312300,
+            400460300,
+            254101700,
+            313046200,
+            293740400,
+            143747700,
+            378657600,
+            180832900,
+            131169000,
+            178704600,
+            189537300,
+            111344600,
+            98278166
           ]
         }
       ],
@@ -174,7 +174,7 @@
             121.04000091552734,
             126,
             115.68000030517578,
-            111.3550033569336
+            null
           ]
         }
       ]
