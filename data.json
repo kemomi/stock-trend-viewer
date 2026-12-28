@@ -1,9 +1,9 @@
 {
   "symbol": "ANT",
-  "fetchedAt": "2026-12-28T10:51:42.495Z",
+  "fetchedAt": "2026-12-28T21:13:38.420Z",
   "range": "3mo",
   "interval": "1d",
-  "currentPrice": 157.05,
+  "currentPrice": 154.16,
   "previousClose": 111.5,
   "currency": "USD",
   "exchange": "NMS",
@@ -16,21 +16,21 @@
       "fullExchangeName": "NasdaqGS",
       "instrumentType": "EQUITY",
       "firstTradeDate": 1795098600,
-      "regularMarketTime": 1798135201,
+      "regularMarketTime": 1798491601,
       "hasPrePostMarketData": true,
       "gmtoffset": -18000,
       "timezone": "EST",
       "exchangeTimezoneName": "America/New_York",
-      "regularMarketPrice": 157.05,
-      "regularMarketChangePercent": 2.707,
-      "fulldayPrice": 153.58,
+      "regularMarketPrice": 154.16,
+      "regularMarketChangePercent": -1.84,
+      "fulldayPrice": 154.5,
       "fulldayChange": 4.951,
       "fulldayChangePercent": 3.238,
       "fiftyTwoWeekHigh": 161.87,
       "fiftyTwoWeekLow": 73.85,
-      "regularMarketDayHigh": 161.87,
-      "regularMarketDayLow": 154.52,
-      "regularMarketVolume": 104027107,
+      "regularMarketDayHigh": 157.685,
+      "regularMarketDayLow": 152.41,
+      "regularMarketVolume": 91024745,
       "longName": "Anthropic, PBC",
       "shortName": "Anthropic, PBC",
       "chartPreviousClose": 111.5,
@@ -38,20 +38,20 @@
       "currentTradingPeriod": {
         "pre": {
           "timezone": "EST",
-          "end": 1798468200,
           "start": 1798448400,
+          "end": 1798468200,
           "gmtoffset": -18000
         },
         "regular": {
           "timezone": "EST",
-          "end": 1798491600,
           "start": 1798468200,
+          "end": 1798491600,
           "gmtoffset": -18000
         },
         "post": {
           "timezone": "EST",
-          "end": 1798506000,
           "start": 1798491600,
+          "end": 1798506000,
           "gmtoffset": -18000
         }
       },
@@ -91,7 +91,8 @@
       1797863400,
       1797949800,
       1798036200,
-      1798122600
+      1798122600,
+      1798468200
     ],
     "indicators": {
       "quote": [
@@ -121,7 +122,8 @@
             136.66000366210938,
             135.1199951171875,
             140.3800048828125,
-            154.52000427246094
+            154.52000427246094,
+            152.41000366210938
           ],
           "close": [
             97.16999816894531,
@@ -148,7 +150,8 @@
             148.5,
             137.85000610351562,
             152.91000366210938,
-            157.0500030517578
+            157.0500030517578,
+            154.16000366210938
           ],
           "volume": [
             857312300,
@@ -175,7 +178,8 @@
             231547400,
             168921200,
             155046000,
-            104027100
+            104027100,
+            91024745
           ],
           "open": [
             111.5,
@@ -202,7 +206,8 @@
             150.55999755859375,
             143.52000427246094,
             140.52000427246094,
-            154.89999389648438
+            154.89999389648438,
+            157.68499755859375
           ],
           "high": [
             115.0999984741211,
@@ -229,7 +234,8 @@
             150.7100067138672,
             146.5,
             153.07000732421875,
-            161.8699951171875
+            161.8699951171875,
+            157.68499755859375
           ]
         }
       ],
@@ -260,7 +266,8 @@
             148.5,
             137.85000610351562,
             152.91000366210938,
-            157.0500030517578
+            157.0500030517578,
+            154.16000366210938
           ]
         }
       ]
